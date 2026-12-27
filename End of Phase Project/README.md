@@ -73,7 +73,7 @@ The model achieves moderate success (~75% accuracy) in predicting pump functiona
 4. **Enhance Data Collection:** Improve data quality by reducing placeholders and capturing more granular data (e.g., maintenance history).
 
 ##  For More Information
-See the full analysis in the [Jupyter Notebook](https://github.com/Uxer-Janine/Flatiron_DS_Phase_3/blob/main/End%20of%20Phase%20Project/index.ipynb) or review this [presentation]().
+See the full analysis in the [Jupyter Notebook](https://github.com/janinerobi/Flatiron_DS_Phase_3/blob/main/End%20of%20Phase%20Project/index.ipynb) or review this [presentation]().
 
 For additional info, contact [janinemakorre@gmail.com](janinemakorre@gmail.com).
 
